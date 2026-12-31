@@ -11,7 +11,8 @@ function render() {
 }
 
 function getStep() {
-  return Number(stepSelect.value);
+  const step = Number.parseInt(stepSelect.value, 10);
+  return [1, 5, 10].includes(step) ? step : 1;
 }
 
 incrementButton.addEventListener("click", () => {
