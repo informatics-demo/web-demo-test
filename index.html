@@ -10,7 +10,16 @@
 <body>
   <main class="counter">
     <h1>カウンター</h1>
+    <p class="version">Version 2.0</p>
     <p id="count" class="count" aria-live="polite">0</p>
+    <div class="step-control">
+      <label for="step">増減幅</label>
+      <select id="step">
+        <option value="1" selected>1</option>
+        <option value="5">5</option>
+        <option value="10">10</option>
+      </select>
+    </div>
     <div class="buttons">
       <button id="decrement" type="button">カウントダウン</button>
       <button id="reset" type="button">リセット</button>

@@ -22,8 +22,14 @@ body {
 }
 
 h1 {
-  margin: 0 0 1rem;
+  margin: 0 0 0.25rem;
   font-size: 1.75rem;
+}
+
+.version {
+  margin: 0 0 1rem;
+  color: #6b7280;
+  font-size: 0.875rem;
 }
 
 .count {
@@ -31,6 +37,28 @@ h1 {
   font-size: 4rem;
   font-weight: 700;
   line-height: 1;
+}
+
+.step-control {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.step-control select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+  color: inherit;
+  font: inherit;
+}
+
+.step-control select:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
 }
 
 .buttons {
